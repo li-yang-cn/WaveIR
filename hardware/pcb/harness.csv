@@ -1,0 +1,9 @@
+harness,carrier_connector,carrier_pin,signal,module_terminal,suggested_colour,wire
+APDS,J3,1,3V3,VCC,red,26-28AWG stranded
+APDS,J3,2,GND,GND,black,26-28AWG stranded
+APDS,J3,3,SDA,SDA,blue,26-28AWG stranded
+APDS,J3,4,SCL,SCL,yellow,26-28AWG stranded
+APDS,J3,5,APDS_INT,INT,white,26-28AWG stranded
+IR,J4,1,3V3,VCC,red,26-28AWG stranded
+IR,J4,2,GND,GND,black,26-28AWG stranded
+IR,J4,3,IR_TX_DAT,DAT,green,26-28AWG stranded

@@ -1,0 +1,1413 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid f63779e0-c147-4c47-8909-a133f4cf4797) (paper "A4")
+(title_block (title "Touchless flush carrier - connectivity draft") (date "2026-11-10") (rev "A1"))
+(lib_symbols
+(symbol "Connector_Generic:Conn_01x07"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x07"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x07_1_1"
+			(rectangle
+				(start -1.27 8.89)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x05"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x05_1_1"
+			(rectangle
+				(start -1.27 6.35)
+				(end 1.27 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x01"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x01_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -1.27)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(symbol (lib_id "Connector_Generic:Conn_01x07") (at 38.1 40.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 7afd7869-8868-4970-aa87-c1f60392a976)
+(property "Reference" "J1" (at 40.64 38.1 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "XIAO LEFT D0-D6" (at 40.64 40.64 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:J1" (at 38.1 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 38.1 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 38.1 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 74cb175a-221a-4276-a6d5-57ff08e9baca))
+(pin "2" (uuid 34d3f30e-bc23-4f81-8960-66a2f9e4f6f5))
+(pin "3" (uuid 8366f9ae-4c75-49c5-a6aa-b7056fedfb38))
+(pin "4" (uuid ace2c62c-ed99-4509-89d8-75595549a13a))
+(pin "5" (uuid c5130468-1ecf-4e26-b31d-991ead2cc28b))
+(pin "6" (uuid e2890f6c-ac79-4734-a25b-ba572a49208f))
+(pin "7" (uuid 0e6050c2-4d3d-49da-b910-41a6330200c3))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "J1") (unit 1)))))
+(wire (pts (xy 33.02 33.02) (xy 25.4 33.02)) (stroke (width 0) (type default)) (uuid 1e72d3eb-414a-4483-8ac1-eaff16017870))
+(label "IR_TX_RAW" (at 25.4 33.02 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 0ac34c4c-ef55-48b2-9d09-ee571c653ef9))
+(wire (pts (xy 33.02 35.56) (xy 25.4 35.56)) (stroke (width 0) (type default)) (uuid 47ae3fa6-5d13-44b3-8edd-156585c89357))
+(label "D1_TEST" (at 25.4 35.56 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 554fe36e-fe36-4106-9f9a-59817285da68))
+(wire (pts (xy 33.02 38.1) (xy 25.4 38.1)) (stroke (width 0) (type default)) (uuid e762fb1e-880c-4dfd-9e5a-54e07fe39f77))
+(label "APDS_INT" (at 25.4 38.1 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 7a906da0-742a-4b34-abba-747feade31d6))
+(wire (pts (xy 33.02 40.64) (xy 25.4 40.64)) (stroke (width 0) (type default)) (uuid 55b368ff-2c6c-415c-8c53-27220cdbbd61))
+(label "IR_RX" (at 25.4 40.64 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 81fc4a2b-9d0c-4d95-b01e-60f6406ab011))
+(wire (pts (xy 33.02 43.18) (xy 25.4 43.18)) (stroke (width 0) (type default)) (uuid 29ad9f92-e83e-49aa-8d36-41f0ec8a0374))
+(label "SDA" (at 25.4 43.18 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 1c1e1a0d-1137-47de-855d-6120f950aed7))
+(wire (pts (xy 33.02 45.72) (xy 25.4 45.72)) (stroke (width 0) (type default)) (uuid 42762716-39e4-4768-a742-6c56d39d4446))
+(label "SCL" (at 25.4 45.72 0) (effects (font (size 1 1)) (justify left bottom)) (uuid f560f5b8-85b9-458a-a2d1-545959a2812e))
+(no_connect (at 33.02 48.26) (uuid 18d3fc51-b0fd-43b5-bfe5-3605a2e12e70))
+(symbol (lib_id "Connector_Generic:Conn_01x07") (at 101.6 40.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid bc7ff214-37a5-40f8-b2b3-6857afb0de88)
+(property "Reference" "J2" (at 104.14 38.1 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "XIAO RIGHT 5V-GND-3V3-D10-D7" (at 104.14 40.64 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:J2" (at 101.6 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 101.6 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 101.6 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 1e52aad6-da95-4ebf-866c-8bd9aa9ae226))
+(pin "2" (uuid f4d2a45d-ac47-483f-be36-62e4706ed1c5))
+(pin "3" (uuid 67fc0806-30b8-4417-baba-f88c5f76500f))
+(pin "4" (uuid 7ef0fb87-4509-44c9-814d-96438b5907e3))
+(pin "5" (uuid 31c13a88-2211-4b1b-b7c8-0438fd919de8))
+(pin "6" (uuid e924169f-4a48-4be9-84c0-aea09fcb7909))
+(pin "7" (uuid 4b272b7a-16de-4e0c-94a0-70adac8e713e))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "J2") (unit 1)))))
+(no_connect (at 96.52 33.02) (uuid a06bf3ed-03d5-4c31-b970-49a6c9067110))
+(wire (pts (xy 96.52 35.56) (xy 88.9 35.56)) (stroke (width 0) (type default)) (uuid 43503538-634d-486b-a300-cab3f25fbe32))
+(label "GND" (at 88.9 35.56 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 66f5ad3d-2d8e-46a7-8b36-78dba90c8189))
+(wire (pts (xy 96.52 38.1) (xy 88.9 38.1)) (stroke (width 0) (type default)) (uuid 781090ce-0602-4df6-a281-badb2e688b86))
+(label "3V3" (at 88.9 38.1 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 77be32e0-e858-4327-9163-59254a9b264f))
+(no_connect (at 96.52 40.64) (uuid 86f75299-09a2-4d60-a381-c3ebe049d771))
+(no_connect (at 96.52 43.18) (uuid cc57064d-8d7f-4ef4-a5fb-9c2dc4f38513))
+(no_connect (at 96.52 45.72) (uuid c1109b0b-f2fa-4af0-a57c-09081433c5f5))
+(no_connect (at 96.52 48.26) (uuid 5416452e-22c4-4ba3-b2af-37b085c3b6cd))
+(symbol (lib_id "Connector_Generic:Conn_01x05") (at 165.1 40.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 66c24c59-5092-4e66-a0a1-3648b2ee30cb)
+(property "Reference" "J3" (at 167.64 38.1 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "APDS: 3V3 GND SDA SCL INT" (at 167.64 40.64 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:J3" (at 165.1 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 165.1 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 165.1 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 3c5d86db-1718-4106-b8be-1ab45bd07b22))
+(pin "2" (uuid c679ee99-fa28-49f7-9bf3-ace4b9834c92))
+(pin "3" (uuid cd4e46c8-da0e-4324-bc84-50f4f6d1c626))
+(pin "4" (uuid f2c5853e-f29c-494e-a0ad-3d1323b6273f))
+(pin "5" (uuid 5460c8ac-4d32-48f0-832e-30ad5c413e76))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "J3") (unit 1)))))
+(wire (pts (xy 160.02 35.56) (xy 152.4 35.56)) (stroke (width 0) (type default)) (uuid 8eb2e1b1-823f-4bf1-bbe0-ea790526535e))
+(label "3V3" (at 152.4 35.56 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 4bfce9bc-5d01-4097-a0ca-de710176fb38))
+(wire (pts (xy 160.02 38.1) (xy 152.4 38.1)) (stroke (width 0) (type default)) (uuid c7c6bfd0-d788-4e12-a0b4-c491874721d8))
+(label "GND" (at 152.4 38.1 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 1b4af436-c598-46fd-a49f-58ea45da66e2))
+(wire (pts (xy 160.02 40.64) (xy 152.4 40.64)) (stroke (width 0) (type default)) (uuid 40823e65-97ca-440d-92e8-632ddd868026))
+(label "SDA" (at 152.4 40.64 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 0a03092d-4636-477e-91e4-1e6a7d2c0bae))
+(wire (pts (xy 160.02 43.18) (xy 152.4 43.18)) (stroke (width 0) (type default)) (uuid a0cfb5e0-a63d-4179-996e-56ffea3b2e9e))
+(label "SCL" (at 152.4 43.18 0) (effects (font (size 1 1)) (justify left bottom)) (uuid ffa1a125-dc1a-410b-b81d-6b38468a58c9))
+(wire (pts (xy 160.02 45.72) (xy 152.4 45.72)) (stroke (width 0) (type default)) (uuid 8456d30b-7b03-4662-bc58-9c4e9f5b803c))
+(label "APDS_INT" (at 152.4 45.72 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 010149cb-cade-4695-8845-cc038eef06d1))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 228.6 40.64 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid a585289a-6948-4445-9415-92d2f5b3af44)
+(property "Reference" "J4" (at 231.14 38.1 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "IR: 3V3 GND DAT" (at 231.14 40.64 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:J4" (at 228.6 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 228.6 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 228.6 40.64 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 165dc665-8d14-4868-aef8-7066dcabfb4e))
+(pin "2" (uuid 8f6d9767-3c3a-423b-aa06-35ca6af0d650))
+(pin "3" (uuid 20184f7e-06be-4fc5-9b85-5c4fe7eeeed9))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "J4") (unit 1)))))
+(wire (pts (xy 223.52 38.1) (xy 215.9 38.1)) (stroke (width 0) (type default)) (uuid bda31931-41f8-42de-acb3-1db718877559))
+(label "3V3" (at 215.9 38.1 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 10a3972c-06c2-4588-a31a-7beb291379b2))
+(wire (pts (xy 223.52 40.64) (xy 215.9 40.64)) (stroke (width 0) (type default)) (uuid 02578283-3542-4bdb-b7f6-fbc266b4d968))
+(label "GND" (at 215.9 40.64 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 94eb6d64-b4ae-4122-b43a-e3792d6e14b1))
+(wire (pts (xy 223.52 43.18) (xy 215.9 43.18)) (stroke (width 0) (type default)) (uuid 7d8d9e30-769e-468e-ba7e-6c05061d9556))
+(label "IR_TX_DAT" (at 215.9 43.18 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 9c74556b-4557-4a93-9f56-001d7e1f01c8))
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 38.1 76.2 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 43f539f1-3336-4409-8167-e755eda1f7a2)
+(property "Reference" "J5" (at 40.64 73.66 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "RX SERVICE: 3V3 GND OUT" (at 40.64 76.2 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:J5" (at 38.1 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 38.1 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 38.1 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid bf7c358d-e3d8-4bd4-9831-d23a907843f0))
+(pin "2" (uuid c45ed34e-7055-4919-9035-3fe382dddc3c))
+(pin "3" (uuid f2e77c14-ecba-4f27-a431-7ebbe5a2168b))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "J5") (unit 1)))))
+(wire (pts (xy 33.02 73.66) (xy 25.4 73.66)) (stroke (width 0) (type default)) (uuid 6dc071a9-0443-4be2-85d0-9e8120b2998f))
+(label "3V3" (at 25.4 73.66 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 6b7c94e2-d816-4900-8db7-c4ae0a6642bf))
+(wire (pts (xy 33.02 76.2) (xy 25.4 76.2)) (stroke (width 0) (type default)) (uuid 349cf9d9-6a01-4113-9606-61a8796f31af))
+(label "GND" (at 25.4 76.2 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 765c8f96-6597-4f56-bd71-84bcda01a081))
+(wire (pts (xy 33.02 78.74) (xy 25.4 78.74)) (stroke (width 0) (type default)) (uuid 4d774fc5-0d3d-4f01-b9c9-537c20b65457))
+(label "IR_RX" (at 25.4 78.74 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 6e7ea7aa-e0e5-4bb0-8dd2-d2930ed9d490))
+(symbol (lib_id "Device:R") (at 101.6 76.2 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 475784f9-5a25-469d-aac0-d1676212d2a2)
+(property "Reference" "R1" (at 104.14 73.66 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "330" (at 104.14 76.2 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:R1" (at 101.6 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 101.6 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 101.6 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid d752f621-c47a-48c3-aa41-771f56419e69))
+(pin "2" (uuid b08d5415-0756-47fc-b5a3-7380382b5f53))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "R1") (unit 1)))))
+(wire (pts (xy 101.6 72.39) (xy 93.98 72.39)) (stroke (width 0) (type default)) (uuid 813843b5-cb54-49c4-ab5e-02789ddc7453))
+(label "IR_TX_RAW" (at 93.98 72.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 6dc9fb54-1909-4cb9-9e74-61c8cf750023))
+(wire (pts (xy 101.6 80.01) (xy 93.98 80.01)) (stroke (width 0) (type default)) (uuid 2e2781c8-0ad8-4622-b680-ad6164188baa))
+(label "IR_TX_DAT" (at 93.98 80.01 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 578e8303-3f96-4d26-8dc9-9579710dcd80))
+(symbol (lib_id "Device:C") (at 165.1 76.2 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid bd97c3de-2983-4ba0-bc03-9db5ed4b31df)
+(property "Reference" "C1" (at 167.64 73.66 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "100n" (at 167.64 76.2 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:C1" (at 165.1 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 165.1 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 165.1 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 921e6718-cf53-46e6-939c-3accd68a0c07))
+(pin "2" (uuid a803f4ae-e81d-487e-90df-92ab719ebc13))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "C1") (unit 1)))))
+(wire (pts (xy 165.1 72.39) (xy 157.48 72.39)) (stroke (width 0) (type default)) (uuid 045a4256-f155-4ca6-ae1e-ee41e493e3ee))
+(label "3V3" (at 157.48 72.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 43c523d6-aa5d-420a-916a-6d9ac2ab669e))
+(wire (pts (xy 165.1 80.01) (xy 157.48 80.01)) (stroke (width 0) (type default)) (uuid 622fc6d6-81f2-48da-aae0-a9a0468bd497))
+(label "GND" (at 157.48 80.01 0) (effects (font (size 1 1)) (justify left bottom)) (uuid cdfb3e5a-8991-451d-bd8d-d373d6132786))
+(symbol (lib_id "Device:C") (at 228.6 76.2 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid a4cfc03b-efc3-4849-99fb-b345e1c78e7d)
+(property "Reference" "C2" (at 231.14 73.66 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "10u" (at 231.14 76.2 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:C2" (at 228.6 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 228.6 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 228.6 76.2 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid fe2ae4e7-61ed-47cd-ba90-a33ae09e07a8))
+(pin "2" (uuid 2f6bf0c8-b6f7-47f2-8d18-33ec582cb5b7))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "C2") (unit 1)))))
+(wire (pts (xy 228.6 72.39) (xy 220.98 72.39)) (stroke (width 0) (type default)) (uuid 609a2dfa-811e-48b7-8b8f-ed3f0b3cbcb6))
+(label "3V3" (at 220.98 72.39 0) (effects (font (size 1 1)) (justify left bottom)) (uuid d2fe3505-263b-452b-b65c-24e8f8078362))
+(wire (pts (xy 228.6 80.01) (xy 220.98 80.01)) (stroke (width 0) (type default)) (uuid adab10a8-980f-4279-b613-d502dfe6e2dd))
+(label "GND" (at 220.98 80.01 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 73c63a1c-485b-4c21-9f0c-45409bb925f4))
+(symbol (lib_id "Device:C") (at 38.1 111.76 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 44d50e5b-626b-4da0-b381-fd99eb733b7f)
+(property "Reference" "C3" (at 40.64 109.22 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "100n" (at 40.64 111.76 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:C3" (at 38.1 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 38.1 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 38.1 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 056fe860-1071-44ac-a85b-78f17f047c07))
+(pin "2" (uuid 151e3b94-a886-4335-a8f0-1e1532659740))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "C3") (unit 1)))))
+(wire (pts (xy 38.1 107.95) (xy 30.48 107.95)) (stroke (width 0) (type default)) (uuid 5eba8cdf-1c18-4001-b582-262a151038f6))
+(label "3V3" (at 30.48 107.95 0) (effects (font (size 1 1)) (justify left bottom)) (uuid f3468cdf-1224-4a6e-bdbe-a105cd9d23a9))
+(wire (pts (xy 38.1 115.57) (xy 30.48 115.57)) (stroke (width 0) (type default)) (uuid e2e4396d-6978-4ec0-baf8-ce2f858b32a6))
+(label "GND" (at 30.48 115.57 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 86025f0e-41ce-4375-b4da-32bd7160021c))
+(symbol (lib_id "Device:C") (at 101.6 111.76 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 294e0741-3b5b-44f4-8228-db8124244449)
+(property "Reference" "C4" (at 104.14 109.22 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "10u" (at 104.14 111.76 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:C4" (at 101.6 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 101.6 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 101.6 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 75fabe4f-d74d-458b-8fb5-4f71df294840))
+(pin "2" (uuid da7b4614-f2c2-4078-91e6-e0df158ad35a))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "C4") (unit 1)))))
+(wire (pts (xy 101.6 107.95) (xy 93.98 107.95)) (stroke (width 0) (type default)) (uuid a5d6be69-3f6f-41ee-87df-c60777f5c80f))
+(label "3V3" (at 93.98 107.95 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 70907748-377a-4b36-99a5-f798de21f519))
+(wire (pts (xy 101.6 115.57) (xy 93.98 115.57)) (stroke (width 0) (type default)) (uuid 3e087c5c-10fd-4683-9ef7-efa58288a1dd))
+(label "GND" (at 93.98 115.57 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 3f93bfa0-bbd5-46c1-bc27-9e96bd9affda))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 165.1 111.76 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid b49c775a-e11e-4c2d-a2df-78434a115e16)
+(property "Reference" "TP1" (at 167.64 109.22 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "GND" (at 167.64 111.76 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP1" (at 165.1 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 165.1 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 165.1 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 810aad5a-071a-46d1-9650-d243496740d7))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP1") (unit 1)))))
+(wire (pts (xy 160.02 111.76) (xy 152.4 111.76)) (stroke (width 0) (type default)) (uuid 46400736-3be0-468d-a799-456be5644d8a))
+(label "GND" (at 152.4 111.76 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 8a35505e-66d4-47ba-a699-37194445a333))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 111.76 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 8182a8f8-47b3-41e0-81e3-fde19991f728)
+(property "Reference" "TP2" (at 231.14 109.22 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "3V3" (at 231.14 111.76 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP2" (at 228.6 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 228.6 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 228.6 111.76 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid aca4aad4-4807-402a-9aec-fcf7f359fc79))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP2") (unit 1)))))
+(wire (pts (xy 223.52 111.76) (xy 215.9 111.76)) (stroke (width 0) (type default)) (uuid 5e811909-c00f-4ea6-993a-568db57ff7c9))
+(label "3V3" (at 215.9 111.76 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 60dc4aa1-12ce-4241-958e-20843aeadd5e))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 38.1 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 825e8a7a-9462-4457-8d47-c57bf1a2dce5)
+(property "Reference" "TP3" (at 40.64 144.78 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "IR_TX_RAW" (at 40.64 147.32 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP3" (at 38.1 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 38.1 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 38.1 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid d9f2efad-94ee-420d-bd24-9cb79f98b2c6))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP3") (unit 1)))))
+(wire (pts (xy 33.02 147.32) (xy 25.4 147.32)) (stroke (width 0) (type default)) (uuid 12065b8e-6822-492d-814a-a80e12b3ce22))
+(label "IR_TX_RAW" (at 25.4 147.32 0) (effects (font (size 1 1)) (justify left bottom)) (uuid a38d3f0d-3d87-4d99-b334-59fb28850382))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 101.6 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 15fa20fd-fd15-4fd3-9701-0411df67b878)
+(property "Reference" "TP4" (at 104.14 144.78 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "IR_TX_DAT" (at 104.14 147.32 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP4" (at 101.6 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 101.6 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 101.6 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 8e30624c-e3e9-498f-afba-920382377391))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP4") (unit 1)))))
+(wire (pts (xy 96.52 147.32) (xy 88.9 147.32)) (stroke (width 0) (type default)) (uuid ca3158d5-d445-418a-82ed-4d12e7356ced))
+(label "IR_TX_DAT" (at 88.9 147.32 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 9fa800e3-7627-4b71-87c9-2206b7a8c5db))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 165.1 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid f5e6d784-0cfa-422b-b743-93a87c30b839)
+(property "Reference" "TP5" (at 167.64 144.78 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "SDA" (at 167.64 147.32 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP5" (at 165.1 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 165.1 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 165.1 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 37abbe3e-8fd2-46d7-9ec0-d9a62fd5619d))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP5") (unit 1)))))
+(wire (pts (xy 160.02 147.32) (xy 152.4 147.32)) (stroke (width 0) (type default)) (uuid da7ee368-753b-4df4-8c01-1666d0a187db))
+(label "SDA" (at 152.4 147.32 0) (effects (font (size 1 1)) (justify left bottom)) (uuid d61ca7e5-ce3a-4dd5-a588-25e906d73c35))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 228.6 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid f30ca767-4276-40f3-87e6-9c0323e3d212)
+(property "Reference" "TP6" (at 231.14 144.78 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "SCL" (at 231.14 147.32 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP6" (at 228.6 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 228.6 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 228.6 147.32 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 0158c30c-5d94-4d65-88f5-056dc5ace117))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP6") (unit 1)))))
+(wire (pts (xy 223.52 147.32) (xy 215.9 147.32)) (stroke (width 0) (type default)) (uuid 02acfaaa-213b-4c1c-b6bb-686629ecfcd5))
+(label "SCL" (at 215.9 147.32 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 100defaa-9648-40b1-866d-a64e23dc1c55))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 38.1 182.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 6ee01220-e993-4085-b30d-366ba64e1111)
+(property "Reference" "TP7" (at 40.64 180.34 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "APDS_INT" (at 40.64 182.88 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP7" (at 38.1 182.88 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 38.1 182.88 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 38.1 182.88 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid d13e2d3d-edeb-4e78-81d9-241ce1fb327a))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP7") (unit 1)))))
+(wire (pts (xy 33.02 182.88) (xy 25.4 182.88)) (stroke (width 0) (type default)) (uuid 40357bad-5d27-4883-bfd3-51012ba9c03c))
+(label "APDS_INT" (at 25.4 182.88 0) (effects (font (size 1 1)) (justify left bottom)) (uuid 26883d6e-e496-41fc-8053-7dedaa54e3c2))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 101.6 182.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 01c69147-5e5c-4168-b8ab-eafbcd4ec726)
+(property "Reference" "TP8" (at 104.14 180.34 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Value" "D1_TEST" (at 104.14 182.88 0) (effects (font (size 1.0 1.0)) (justify left) ))
+(property "Footprint" "Flush:TP8" (at 101.6 182.88 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Datasheet" "" (at 101.6 182.88 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(property "Description" "" (at 101.6 182.88 0) (effects (font (size 1.0 1.0)) (justify left) hide))
+(pin "1" (uuid 68575f02-ff52-4bb3-9726-4d9a734c6139))
+(instances (project "flush-carrier" (path "/f63779e0-c147-4c47-8909-a133f4cf4797" (reference "TP8") (unit 1)))))
+(wire (pts (xy 96.52 182.88) (xy 88.9 182.88)) (stroke (width 0) (type default)) (uuid 5cd42319-f052-4353-9ed7-c63ebfec7052))
+(label "D1_TEST" (at 88.9 182.88 0) (effects (font (size 1 1)) (justify left bottom)) (uuid b6e115eb-67fc-4587-b0a1-46408ba9e2e5))
+)

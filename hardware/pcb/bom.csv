@@ -1,0 +1,23 @@
+reference,value,footprint_or_purchase,status
+J1,XIAO LEFT D0-D6,Taobao HDR2.54-1x7P female vertical; body18.18x2.50x8.50mm; tail3.3mm; PCB drill1.02mm; drawing08,USER_LISTING_DRAWING_SELECTED; insertion fit pending
+J2,XIAO RIGHT 5V-GND-3V3-D10-D7,Taobao HDR2.54-1x7P female vertical; body18.18x2.50x8.50mm; tail3.3mm; PCB drill1.02mm; drawing08,USER_LISTING_DRAWING_SELECTED; insertion fit pending
+J3,APDS: 3V3 GND SDA SCL INT,JST B5B-XH-A; 2.50mm vertical; mate XHP-5; contacts SXH-001T-P0.6 for AWG26-28,CONNECTOR_SELECTED; verify assembly before order
+J4,IR: 3V3 GND DAT,JST B3B-XH-A; 2.50mm vertical; mate XHP-3; contacts SXH-001T-P0.6 for AWG26-28,CONNECTOR_SELECTED; verify assembly before order
+J5,RX SERVICE: 3V3 GND OUT,2.54mm through-hole connector; final locking connector TBD,DRAFT
+R1,330R 1% AXIAL,Vishay MRS16000C3300FCT00; body height <= 2.6mm; form leads to 7.62mm pitch,REFERENCE_MPN_SELECTED; sourced envelope; assembly verification pending
+C1,100nF 50V P5.08,User-selected generic; vendor not qualified 5.08mm radial 100nF 50V; exact body/dielectric pending; body height <= 8.0mm; form leads to 5.08mm pitch,USER_ACCEPTED_APPROXIMATE_ENVELOPE_FOR_TRIAL
+C2,10uF 50V P5.08,User-selected generic; vendor not qualified 5.08mm radial 10uF 50V; exact body/dielectric pending; body height <= 12.0mm; form leads to 5.08mm pitch,USER_ACCEPTED_APPROXIMATE_ENVELOPE_FOR_TRIAL
+C3,100nF 50V P5.08,User-selected generic; vendor not qualified 5.08mm radial 100nF 50V; exact body/dielectric pending; body height <= 8.0mm; form leads to 5.08mm pitch,USER_ACCEPTED_APPROXIMATE_ENVELOPE_FOR_TRIAL
+C4,10uF 50V P5.08,User-selected generic; vendor not qualified 5.08mm radial 10uF 50V; exact body/dielectric pending; body height <= 12.0mm; form leads to 5.08mm pitch,USER_ACCEPTED_APPROXIMATE_ENVELOPE_FOR_TRIAL
+TP1,GND,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+TP2,3V3,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+TP3,IR_TX_RAW,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+TP4,IR_TX_DAT,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+TP5,SDA,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+TP6,SCL,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+TP7,APDS_INT,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+TP8,D1_TEST,Test pad copper diameter1.8mm; plated drill0.8mm; no separate purchased component,PCB_FEATURE_NO_PURCHASE
+H1,M2 CLEARANCE,2.4mm non-plated hole,DRAFT
+H2,M2 CLEARANCE,2.4mm non-plated hole,DRAFT
+H3,M2 CLEARANCE,2.4mm non-plated hole,DRAFT
+H4,M2 CLEARANCE,2.4mm non-plated hole,DRAFT

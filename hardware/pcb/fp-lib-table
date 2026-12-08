@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Flush") (type "KiCad") (uri "${KIPRJMOD}/Flush.pretty") (options "") (descr "Draft carrier footprints")))
